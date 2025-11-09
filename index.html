@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mi Curriculum</title>
+    <link href="styles.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Boostrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+
+  <body>
+    <script type="module" src="app.js"></script>
+
+    <nav class="navbar header">
+      <div class="navbar-left">
+        <p class=" title">DAVID CORREA BELTRAN</p>
+      </div>
+
+      <div class="navbar-right nav-links">
+        <a href="#sobre-mi">Sobre mi</a>
+        <a href="#contacto">Contacto</a>
+        <dropdown-link>
+          <a slot="trigger">Proyectos</a>
+          <div slot="menu">
+            <a href="https://github.com/dekoov/MPLS-LDP-WAN-Branch-Interconnection-Project">Interconexion HQ-S</a>
+            <a href="https://github.com/dekoov/CurioHub">Contribucion CurioHub</a>
+          </div>
+        </dropdown-link>
+        <a href=""><i class="fa-brands fa-linkedin"></i></a>
+        <a href=""><i class="fa-brands fa-github"></i></a>
+      </div>
+    </nav>
+
+    <main>
+      <div class="controls">
+        <button class="btn-control" id="toggleAll">Expandir/Colapsar Todo</button>
+      </div>
+
+      <div class="section-container fade-in">
+        <div class="section-header education" data-section="education">
+          <h2><i class="fas fa-graduation-cap"></i> Educación</h2>
+          <span class="toggle-icon">▼</span>
+        </div>
+        <div class="section-content expanded" id="education-content">
+          <section class="summary">
+            <h3>Universidad de las Fuerzas Armadas ESPE</h3>
+            <ul>
+              <li>Ingeniería en Tecnologías de la Información</li>
+              <li>2022 - Presente</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+
+      <div class="section-container fade-in">
+        <div class="section-header experience" data-section="experience">
+          <h2><i class="fas fa-briefcase"></i> Experiencia Laboral</h2>
+          <span class="toggle-icon">▼</span>
+        </div>
+        <div class="section-content expanded" id="experience-content">
+          <section class="experience">
+            <h3>Desarrollador Web - Proyecto Personal</h3>
+            <ul>
+              <li>Desarrollo de un sitio web personal utilizando Laravel y React.</li>
+              <li>Implementación de diseño responsivo, con uso de plantillas Blade, PHP, TailWindCss y React.js</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+
+      <div class="section-container fade-in">
+        <div class="section-header skills" data-section="skills">
+          <h2><i class="fas fa-code"></i> Habilidades</h2>
+          <span class="toggle-icon">▼</span>
+        </div>
+        <div class="section-content skills-content expanded" id="skills-content">
+          <section class="skills">
+            <ul>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Trabajo en equipo</li>
+              <li>Resolución de problemas</li>
+              <li>Comunicación efectiva</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+
+      <div class="section-container fade-in">
+        <div class="section-header experience" data-section="experience">
+          <h2><i class="fa-solid fa-address-book"></i> Sobre mi</h2>
+          <span class="toggle-icon">▼</span>
+        </div>
+        <div class="section-content expanded" id="experience-content">
+          <section class="experience" id="sobre-mi">
+            <h3>Hola, soy David Correa Beltrán</h3>
+            <ul>
+              <li>Vivo en la ciudad de Guayaquil,tengo 21 años y estoy estudiando actualmente Ingeniería en Tecnologias de la Información</li>
+              <li>Me interesan las computadoras desde temprana edad, todo fue por mi interes en los videojuegos y mi PC de bajos recursos</li>
+              <li>Gracias a eso me interese mucho en formas de optimizarla, sistemas operativos y hardware de PCs de escritorio</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+
+    </main>
+
+    <div class="scroll-top" id="scrollTop">
+      <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <section class="contact" id="contacto">
+      <h2>Enlaces de contacto</h2>
+      <div class="links">
+        <a href="https://www.linkedin.com/in/david-correa-b04/" target="_blank">LinkedIn</a>
+        <a href="https://www.facebook.com/david.correa.7540" target="_blank">Facebook</a>
+        <a href="https://github.com/_dekov" target="_blank">GitHub</a>
+      </div>
+    </section>
+  </body>
+</html>
